@@ -1,12 +1,22 @@
 Welcome to the tutorial TRALE for dummies!
 
-- Quick Start
+- [Quick Start](#quick_start)
     - Types
     - Features
     - Lexicons
     - Rules
     - Your first grammar!
 - Type Feature Structure
+    - Types
+    - Features
+    - Nested Hierarchy
 - Rule Design
+    - CFG Rules
+    - Agreement
+    - Gapping
+- Lists
+    - Declaration
+    - Operations
+- 
 - Common Exceptions
 - Links
