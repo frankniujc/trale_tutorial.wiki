@@ -17,6 +17,6 @@ Welcome to the tutorial TRALE for dummies!
 - Lists
     - Declaration
     - Operations
-- 
+    - SubCat Lists
 - Common Exceptions
 - Links
