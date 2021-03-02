@@ -1,9 +1,9 @@
 Welcome to the tutorial TRALE for dummies!
 
 - Quick Start
-    - Type
-    - Feature
-    - Lexicon
+    - Types
+    - Features
+    - Lexicons
     - Rules
     - Your first grammar!
 - Type Feature Structure
