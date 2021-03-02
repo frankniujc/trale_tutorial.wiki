@@ -1,6 +1,6 @@
 Welcome to the tutorial TRALE for dummies!
 
-- [Quick Start](#quick_start)
+- [Quick Start](quick_start)
     - Types
     - Features
     - Lexicons
