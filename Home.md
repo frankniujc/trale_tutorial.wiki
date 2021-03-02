@@ -1,5 +1,7 @@
+# TRALE for Dummies
 Welcome to the tutorial TRALE for dummies!
 
+## Table of Content
 - [Quick Start](1.-Quick-Start)
     - [Types](1.-Quick-Start#Types)
     - [Features](1.-Quick-Start#Features)
