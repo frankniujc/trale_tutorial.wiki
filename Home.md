@@ -9,6 +9,7 @@ Welcome to the tutorial TRALE for dummies!
 - Type Feature Structure
     - Types
     - Features
+    - Inheritance
     - Nested Hierarchy
 - Rule Design
     - CFG Rules
