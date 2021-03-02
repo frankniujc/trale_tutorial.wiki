@@ -3,9 +3,9 @@ Welcome to the tutorial TRALE for dummies!
 - [Quick Start](1.-Quick-Start)
     - [Types](1.-Quick-Start#Types)
     - [Features](1.-Quick-Start#Features)
-    - Lexicons
-    - Rules
-    - Your first grammar!
+    - [Lexicons](1.-Quick-Start#Lexicons)
+    - [Rules](1.-Quick-Start#Rules)
+    - [Your First Grammar!](1.-Quick-Start#Your-First-Grammar!)
 - Type Feature Structure
     - Types
     - Features
