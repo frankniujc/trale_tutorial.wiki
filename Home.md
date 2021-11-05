@@ -9,14 +9,8 @@ Welcome to the tutorial TRALE for dummies!
     - [Rules](1.-Quick-Start#Rules)
     - [Your First Grammar!](1.-Quick-Start#Your-First-Grammar)
 - [Type Feature Structure](2.-Type-Feature-Structure)
-    - [Types](2.-Type-Feature-Structure#Types)
-    - [Features](2.-Type-Feature-Structure#Features)
-    - [Inheritance](2.-Type-Feature-Structure#Inheritance)
-    - [Nested Hierarchy](2.-Type-Feature-Structure#Nested-Hierarchy)
-- Rule Design
-    - CFG Rules
-    - Agreement
-    - Gapping
+    - [Types and Features](2.-Type-Feature-Structure#Types-and-Features)
+    - [Agreement](2.-Type-Feature-Structure#Agreement)
 - Lists
     - Declaration
     - Operations
