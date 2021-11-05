@@ -11,9 +11,12 @@ Welcome to the tutorial TRALE for dummies!
 - [Type Feature Structure](2.-Type-Feature-Structure)
     - [Types and Features](2.-Type-Feature-Structure#Types-and-Features)
     - [Agreement](2.-Type-Feature-Structure#Agreement)
-- Lists
-    - Declaration
-    - Operations
-    - SubCat Lists
+- [Lists](3.-Lists)
+    - [Declaration](3.-Lists#Declaration)
+    - [Operations](3.-Lists#Operations)
+    - [SubCat Lists](3.-Lists#SubCat-Lists)
+- Goals
+    - Basics
+    - Examples
 - Common Exceptions
 - Links
