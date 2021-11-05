@@ -15,8 +15,8 @@ Welcome to the tutorial TRALE for dummies!
     - [Declaration](3.-Lists#Declaration)
     - [Operations](3.-Lists#Operations)
     - [SubCat Lists](3.-Lists#SubCat-Lists)
-- Goals
-    - Basics
-    - Examples
-- Common Exceptions
-- Links
+- [Goals](4.-Goals)
+    - [Basics](4.-Goals#Basics)
+    - [Examples](4.-Goals#Examples)
+- [Common Exceptions](5.-Common-Exceptions)
+- [Links](6.-Links)
