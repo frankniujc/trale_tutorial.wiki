@@ -1,5 +1,5 @@
-# TRALE for Dummies
-Welcome to the tutorial TRALE for dummies!
+# TRALE for Incredibly Smart UofT Students
+Welcome to the tutorial TRALE for incredibly smart UofT students!
 
 ## Table of Content
 - [Quick Start](1.-Quick-Start)
