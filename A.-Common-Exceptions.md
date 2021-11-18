@@ -56,3 +56,18 @@ or in the rules.
 ```prolog
     cat> (a, list:(List, [])),
 ```
+
+### ! ale(feat_intro(...))
+
+```prolog
+a sub [b, c, f].
+    b intro [f:f].
+    c intro [f:f].
+```
+TRALE does not allow duplicated feature names for types that do not inherent each other.
+
+To solve this problem, either rename the features, or group the types into a supertype.
+```prolog
+a sub [b_c, f].
+    b_c sub [b, c] intro [f: f].
+```
