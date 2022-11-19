@@ -57,7 +57,7 @@ or in the rules.
     cat> (a, list:(List, [])),
 ```
 
-### ! ale(feat_intro(...))
+## ! ale(feat_intro(...))
 
 ```prolog
 a sub [b, c, f].
